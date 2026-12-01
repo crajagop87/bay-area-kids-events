@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-11-29T21:31:52.631396+00:00",
+  "run_at": "2026-12-01T04:23:07.561862+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 516,
-  "deduped_events": 498,
+  "raw_events": 641,
+  "deduped_events": 624,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 27
+      "count": 30
     },
     {
       "source": "San Mateo County Library",
@@ -19,12 +19,12 @@
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 31
+      "count": 28
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 34
+      "count": 37
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 18
+      "count": 22
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 32
+      "count": 36
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 86
+      "count": 94
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 44
+      "count": 46
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 21
+      "count": 24
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -234,12 +234,12 @@
     {
       "source": "Bay Area Kid Fun",
       "status": "ok",
-      "count": 26
+      "count": 35
     },
     {
       "source": "510 Families",
       "status": "ok",
-      "count": 33
+      "count": 115
     },
     {
       "source": "Bay Area Kids Go",
@@ -254,17 +254,17 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 0
+      "count": 12
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -274,7 +274,7 @@
     {
       "source": "Cantor Arts Center",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "source": "Hidden Villa Farm",
@@ -284,7 +284,7 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 9
+      "count": 11
     },
     {
       "source": "Exploratorium",
@@ -299,7 +299,7 @@
     {
       "source": "Lawrence Hall of Science",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "Los Altos Summer Concert Series",
