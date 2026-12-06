@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-12-05T21:40:49.274298+00:00",
+  "run_at": "2026-12-06T21:35:55.862456+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 535,
-  "deduped_events": 516,
+  "raw_events": 534,
+  "deduped_events": 510,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 27
+      "count": 26
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 43
+      "count": 44
     },
     {
       "source": "San Francisco Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 29
+      "count": 32
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 87
+      "count": 85
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 35
+      "count": 37
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 23
+      "count": 24
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -254,7 +254,7 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "CuriOdyssey",
@@ -264,7 +264,7 @@
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -279,12 +279,12 @@
     {
       "source": "Hidden Villa Farm",
       "status": "ok",
-      "count": 19
+      "count": 24
     },
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "source": "Exploratorium",
