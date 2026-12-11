@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-12-10T04:51:19.715135+00:00",
+  "run_at": "2026-12-11T06:54:41.316947+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 485,
-  "deduped_events": 457,
+  "raw_events": 447,
+  "deduped_events": 413,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 22
+      "count": 21
     },
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 25
+      "count": 19
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 26
+      "count": 23
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 39
+      "count": 34
     },
     {
       "source": "San Francisco Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 22
+      "count": 20
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 60
+      "count": 49
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 34
+      "count": 31
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 22
+      "count": 21
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -284,7 +284,7 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 12
+      "count": 5
     },
     {
       "source": "Exploratorium",
@@ -294,7 +294,7 @@
     {
       "source": "Oakland Children's Fairyland",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "source": "Lawrence Hall of Science",
