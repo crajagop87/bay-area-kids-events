@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-13T05:28:03.101189+00:00",
+  "run_at": "2026-12-14T04:46:42.039968+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 419,
-  "deduped_events": 376,
+  "raw_events": 418,
+  "deduped_events": 371,
   "channels": [
     {
       "source": "Palo Alto City Library",
@@ -14,17 +14,17 @@
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 14
+      "count": 13
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 32
+      "count": 29
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 16
+      "count": 18
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 19
+      "count": 21
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 47
+      "count": 51
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 30
+      "count": 29
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 20
+      "count": 21
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -254,12 +254,12 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "source": "Hiller Aviation Museum",
@@ -284,7 +284,7 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
       "source": "Exploratorium",
@@ -294,7 +294,7 @@
     {
       "source": "Oakland Children's Fairyland",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Lawrence Hall of Science",
