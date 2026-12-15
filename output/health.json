@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-12-14T04:46:42.039968+00:00",
+  "run_at": "2026-12-15T11:07:11.416331+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 418,
-  "deduped_events": 371,
+  "raw_events": 1070,
+  "deduped_events": 988,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 14
+      "count": 16
     },
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 19
+      "count": 149
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 13
+      "count": 202
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 29
+      "count": 111
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 18
+      "count": 120
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 21
+      "count": 115
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 51
+      "count": 113
     },
     {
       "source": "Mountain View Public Library",
@@ -234,7 +234,7 @@
     {
       "source": "Bay Area Kid Fun",
       "status": "ok",
-      "count": 30
+      "count": 24
     },
     {
       "source": "510 Families",
@@ -254,7 +254,7 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "CuriOdyssey",
@@ -274,7 +274,7 @@
     {
       "source": "Cantor Arts Center",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "source": "Hidden Villa Farm",
@@ -299,7 +299,7 @@
     {
       "source": "Lawrence Hall of Science",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "source": "Los Altos Summer Concert Series",
