@@ -1,247 +1,5 @@
 [
   {
-    "title": "Bilingual (Spanish/English) Storytime & Craft",
-    "start_datetime": "2026-12-18T19:00:00+00:00",
-    "end_datetime": "2026-12-18T20:00:00+00:00",
-    "venue": "Sunnyvale Public Library",
-    "city": "Sunnyvale",
-    "county": "Santa Clara",
-    "lat": 37.3688,
-    "lng": -122.0363,
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sunnyvale.libcal.com/event/14783091",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "sunnyvale_pl",
-    "source_url": "https://sunnyvale.libcal.com/event/14783091",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
-    "dedupe_key": "5b147f8b8e9d",
-    "is_camp": false,
-    "tags": [
-      "arts & crafts",
-      "drop-in",
-      "free",
-      "indoors",
-      "rainy day",
-      "south bay",
-      "storytime",
-      "weekday"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "CANCELED: Itty Bitty Jamboree",
-    "start_datetime": "2026-12-18T20:00:00+00:00",
-    "end_datetime": "2026-12-18T21:00:00+00:00",
-    "venue": "Santa Clara County Library District \u2014 Children's Activity Room",
-    "city": "Santa Clara County Library District",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sccl.bibliocommons.com/events/695846a7111b9da65caa3300",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "Santa Clara County Library District",
-    "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
-    "dedupe_key": "584f7cec1f4d",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "free",
-      "indoors",
-      "rainy day",
-      "south bay",
-      "weekday"
-    ],
-    "age_group": "kids"
-  },
-  {
-    "title": "Teen Scape",
-    "start_datetime": "2026-12-18T22:00:00+00:00",
-    "end_datetime": "2026-12-19T00:00:00+00:00",
-    "venue": "Oakland Public Library \u2014 Meeting Room",
-    "city": "Oakland Public Library",
-    "county": "Alameda",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://oaklandlibrary.bibliocommons.com/events/698a265894297d3600ab11eb",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "Oakland Public Library",
-    "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
-    "dedupe_key": "22bea68cbcd2",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "east bay",
-      "free",
-      "indoors",
-      "rainy day",
-      "weekday"
-    ],
-    "age_group": "teens"
-  },
-  {
-    "title": "Early Learning Playtime",
-    "start_datetime": "2026-12-18T23:00:00+00:00",
-    "end_datetime": "2026-12-19T01:00:00+00:00",
-    "venue": "Sunnyvale Public Library",
-    "city": "Sunnyvale",
-    "county": "Santa Clara",
-    "lat": 37.3688,
-    "lng": -122.0363,
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sunnyvale.libcal.com/event/14782882",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "sunnyvale_pl",
-    "source_url": "https://sunnyvale.libcal.com/event/14782882",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
-    "dedupe_key": "cdf07f456b2a",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "free",
-      "indoors",
-      "rainy day",
-      "south bay",
-      "weekday"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Holiday Crafts for Grades K-5",
-    "start_datetime": "2026-12-18T23:30:00+00:00",
-    "end_datetime": "2026-12-19T00:30:00+00:00",
-    "venue": "Santa Clara County Library District \u2014 Activity Room ",
-    "city": "Santa Clara County Library District",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sccl.bibliocommons.com/events/6af901914653e9002c38364f",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "Santa Clara County Library District",
-    "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
-    "dedupe_key": "bdc7d99ef82e",
-    "is_camp": false,
-    "tags": [
-      "arts & crafts",
-      "drop-in",
-      "free",
-      "indoors",
-      "rainy day",
-      "south bay",
-      "weekday"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "LEGO Fridays!",
-    "start_datetime": "2026-12-19T00:00:00+00:00",
-    "end_datetime": "2026-12-19T01:00:00+00:00",
-    "venue": "Palo Alto City Library",
-    "city": "Palo Alto City Library",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://paloalto.bibliocommons.com/events/6a25aace2ea730c17ab50497",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "Palo Alto City Library",
-    "source_url": "https://paloalto.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:09.261993+00:00",
-    "dedupe_key": "9edc27c79981",
-    "is_camp": false,
-    "tags": [
-      "arts & crafts",
-      "drop-in",
-      "free",
-      "indoors",
-      "palo alto",
-      "rainy day",
-      "weekday"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "LEGO\u00ae Fun",
-    "start_datetime": "2026-12-19T18:00:00+00:00",
-    "end_datetime": "2026-12-19T19:00:00+00:00",
-    "venue": "San Jose Public Library",
-    "city": "San Jose Public Library",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31adee",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "San Jose Public Library",
-    "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
-    "dedupe_key": "73abe487c174",
-    "is_camp": false,
-    "tags": [
-      "arts & crafts",
-      "drop-in",
-      "free",
-      "indoors",
-      "rainy day",
-      "south bay",
-      "weekend"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Family Storytime",
-    "start_datetime": "2026-12-19T18:00:00+00:00",
-    "end_datetime": "2026-12-19T18:30:00+00:00",
-    "venue": "Contra Costa County Library \u2014 Children's Library",
-    "city": "Contra Costa County Library",
-    "county": "Contra Costa",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://ccclib.bibliocommons.com/events/6a4ebb6bf213992f00c2e185",
-    "category": "library",
-    "source_channel": "library",
-    "source_name": "Contra Costa County Library",
-    "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
-    "dedupe_key": "053348ead484",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "east bay",
-      "free",
-      "indoors",
-      "rainy day",
-      "storytime",
-      "weekend"
-    ],
-    "age_group": "kids"
-  },
-  {
     "title": "Palo Alto Junior Museum & Zoo \u2014 Open",
     "start_datetime": "2026-12-19T18:00:00+00:00",
     "end_datetime": "2026-12-20T01:00:00+00:00",
@@ -257,7 +15,7 @@
     "source_channel": "venue",
     "source_name": "Palo Alto Junior Museum & Zoo",
     "source_url": "https://www.paloaltozoo.org/visit",
-    "last_verified": "2026-12-18T18:36:06.663000+00:00",
+    "last_verified": "2026-12-19T18:02:34.000785+00:00",
     "dedupe_key": "0556435c64b8",
     "is_camp": false,
     "tags": [
@@ -265,33 +23,6 @@
       "book ahead",
       "indoors",
       "palo alto",
-      "rainy day",
-      "weekend"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Today\u2019s Schedule 10-5",
-    "start_datetime": "2026-12-19T18:00:00+00:00",
-    "end_datetime": "2026-12-20T01:00:00+00:00",
-    "venue": "Hiller Aviation Museum",
-    "city": "San Carlos",
-    "county": "San Mateo",
-    "age_range": "Families",
-    "cost": "Paid",
-    "cost_amount": 15.0,
-    "ticket_status": "book ahead \u2014 sells out",
-    "ticket_url": "https://www.hiller.org/event/todays-schedule-10-5/2026-12-19/",
-    "category": "venue",
-    "source_channel": "venue",
-    "source_name": "Hiller Aviation Museum",
-    "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926114+00:00",
-    "dedupe_key": "309e3d61978b",
-    "is_camp": false,
-    "tags": [
-      "indoors",
-      "peninsula",
       "rainy day",
       "weekend"
     ],
@@ -313,7 +44,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "1216f5c85b35",
     "is_camp": false,
     "tags": [
@@ -344,7 +75,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "a6222359690e",
     "is_camp": false,
     "tags": [
@@ -374,7 +105,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "e7ea92b2b6af",
     "is_camp": false,
     "tags": [
@@ -404,7 +135,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926143+00:00",
+    "last_verified": "2026-12-19T18:02:39.013914+00:00",
     "dedupe_key": "cbf08883b20f",
     "is_camp": false,
     "tags": [
@@ -431,7 +162,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "7dbd514608d1",
     "is_camp": false,
     "tags": [
@@ -460,7 +191,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "ff561888bc73",
     "is_camp": false,
     "tags": [
@@ -490,7 +221,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "a69ae865a74d",
     "is_camp": false,
     "tags": [
@@ -521,7 +252,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14783192",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "d51bc3032f5a",
     "is_camp": false,
     "tags": [
@@ -531,35 +262,6 @@
       "rainy day",
       "south bay",
       "storytime",
-      "weekend"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Archery ",
-    "start_datetime": "2026-12-19T19:00:00+00:00",
-    "end_datetime": "2026-12-19T20:00:00+00:00",
-    "venue": "Hidden Villa Farm",
-    "city": "Los Altos Hills",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Paid",
-    "cost_amount": 8.0,
-    "ticket_status": "some tours require registration",
-    "ticket_url": "https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/",
-    "category": "venue",
-    "source_channel": "venue",
-    "source_name": "Hidden Villa Farm",
-    "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899117+00:00",
-    "dedupe_key": "b6cde76378bb",
-    "is_camp": false,
-    "tags": [
-      "animals",
-      "book ahead",
-      "farm",
-      "outdoors",
-      "south bay",
       "weekend"
     ],
     "age_group": "family"
@@ -580,7 +282,7 @@
     "source_channel": "venue",
     "source_name": "Oakland Children's Fairyland",
     "source_url": "https://fairyland.org/upcoming-events/",
-    "last_verified": "2026-12-18T18:36:23.142718+00:00",
+    "last_verified": "2026-12-19T18:02:45.295992+00:00",
     "dedupe_key": "4bdf775a3439",
     "is_camp": false,
     "tags": [
@@ -605,7 +307,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "e2f2a5d95c1e",
     "is_camp": false,
     "tags": [
@@ -634,7 +336,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899163+00:00",
+    "last_verified": "2026-12-19T18:02:40.547319+00:00",
     "dedupe_key": "a738fe4ba12d",
     "is_camp": false,
     "tags": [
@@ -664,7 +366,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "59e032661814",
     "is_camp": false,
     "tags": [
@@ -693,7 +395,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "a76967ccf49e",
     "is_camp": false,
     "tags": [
@@ -725,7 +427,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/17445975",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "282976496e17",
     "is_camp": false,
     "tags": [
@@ -755,7 +457,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "8a16c18faac0",
     "is_camp": false,
     "tags": [
@@ -788,7 +490,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/17955080",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "7649ee94ab95",
     "is_camp": false,
     "tags": [
@@ -818,7 +520,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "bcf1f116b3cc",
     "is_camp": false,
     "tags": [
@@ -847,7 +549,7 @@
     "source_channel": "venue",
     "source_name": "Palo Alto Junior Museum & Zoo",
     "source_url": "https://www.paloaltozoo.org/visit",
-    "last_verified": "2026-12-18T18:36:06.663031+00:00",
+    "last_verified": "2026-12-19T18:02:34.000832+00:00",
     "dedupe_key": "503ef054d499",
     "is_camp": false,
     "tags": [
@@ -876,7 +578,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926152+00:00",
+    "last_verified": "2026-12-19T18:02:39.013956+00:00",
     "dedupe_key": "9d5d725c5e87",
     "is_camp": false,
     "tags": [
@@ -903,7 +605,7 @@
     "source_channel": "venue",
     "source_name": "Cantor Arts Center",
     "source_url": "https://museum.stanford.edu/events",
-    "last_verified": "2026-12-18T18:36:17.499209+00:00",
+    "last_verified": "2026-12-19T18:02:40.238737+00:00",
     "dedupe_key": "c9ea2091d02c",
     "is_camp": false,
     "tags": [
@@ -933,7 +635,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926159+00:00",
+    "last_verified": "2026-12-19T18:02:39.013970+00:00",
     "dedupe_key": "1225c43c180d",
     "is_camp": false,
     "tags": [
@@ -960,7 +662,7 @@
     "source_channel": "library",
     "source_name": "Palo Alto City Library",
     "source_url": "https://paloalto.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:09.261993+00:00",
+    "last_verified": "2026-12-19T18:01:10.856120+00:00",
     "dedupe_key": "47218c87a779",
     "is_camp": false,
     "tags": [
@@ -989,7 +691,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "b15d938fb638",
     "is_camp": false,
     "tags": [
@@ -1018,7 +720,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926165+00:00",
+    "last_verified": "2026-12-19T18:02:39.013982+00:00",
     "dedupe_key": "00c9f4ff41f6",
     "is_camp": false,
     "tags": [
@@ -1045,7 +747,7 @@
     "source_channel": "venue",
     "source_name": "Oakland Children's Fairyland",
     "source_url": "https://fairyland.org/upcoming-events/",
-    "last_verified": "2026-12-18T18:36:23.142744+00:00",
+    "last_verified": "2026-12-19T18:02:45.296029+00:00",
     "dedupe_key": "d78b6a5b64c3",
     "is_camp": false,
     "tags": [
@@ -1070,7 +772,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "b5bb03195023",
     "is_camp": false,
     "tags": [
@@ -1078,35 +780,6 @@
       "free",
       "indoors",
       "rainy day",
-      "south bay",
-      "weekend"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Umoja Pranayama: Breathwork Fundamentals ",
-    "start_datetime": "2026-12-20T21:00:00+00:00",
-    "end_datetime": "2026-12-20T22:30:00+00:00",
-    "venue": "Hidden Villa Farm",
-    "city": "Los Altos Hills",
-    "county": "Santa Clara",
-    "age_range": "Families",
-    "cost": "Paid",
-    "cost_amount": 8.0,
-    "ticket_status": "some tours require registration",
-    "ticket_url": "https://www.hiddenvilla.org/programs/catalog/515-umoja-pranayama-breathwork-fundamentals/region-HV/",
-    "category": "venue",
-    "source_channel": "venue",
-    "source_name": "Hidden Villa Farm",
-    "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899179+00:00",
-    "dedupe_key": "faa27285c486",
-    "is_camp": false,
-    "tags": [
-      "animals",
-      "book ahead",
-      "farm",
-      "outdoors",
       "south bay",
       "weekend"
     ],
@@ -1128,7 +801,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "29654e9a6e84",
     "is_camp": false,
     "tags": [
@@ -1157,7 +830,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "ece20f7b4dc3",
     "is_camp": false,
     "tags": [
@@ -1187,7 +860,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "c411c7917293",
     "is_camp": false,
     "tags": [
@@ -1216,7 +889,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926172+00:00",
+    "last_verified": "2026-12-19T18:02:39.013995+00:00",
     "dedupe_key": "3128232155cc",
     "is_camp": false,
     "tags": [
@@ -1243,7 +916,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899194+00:00",
+    "last_verified": "2026-12-19T18:02:40.547383+00:00",
     "dedupe_key": "d05e3dbafd5d",
     "is_camp": false,
     "tags": [
@@ -1272,7 +945,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899207+00:00",
+    "last_verified": "2026-12-19T18:02:40.547429+00:00",
     "dedupe_key": "9301fbe39bdf",
     "is_camp": false,
     "tags": [
@@ -1302,7 +975,7 @@
     "source_channel": "library",
     "source_name": "San Mateo County Library",
     "source_url": "https://smcl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:16.598709+00:00",
+    "last_verified": "2026-12-19T18:01:20.066751+00:00",
     "dedupe_key": "44c8914f416a",
     "is_camp": false,
     "tags": [
@@ -1334,7 +1007,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/13652719",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "9f6315d191ba",
     "is_camp": false,
     "tags": [
@@ -1364,7 +1037,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "49a8315d548c",
     "is_camp": false,
     "tags": [
@@ -1396,7 +1069,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17736573",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "2fb6b810a7da",
     "is_camp": false,
     "tags": [
@@ -1427,7 +1100,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15454498",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "23aa883bc014",
     "is_camp": false,
     "tags": [
@@ -1456,7 +1129,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "cdb8d4e521b7",
     "is_camp": false,
     "tags": [
@@ -1485,7 +1158,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "a51e4c966b91",
     "is_camp": false,
     "tags": [
@@ -1514,7 +1187,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926178+00:00",
+    "last_verified": "2026-12-19T18:02:39.014007+00:00",
     "dedupe_key": "d9d7502d8ec9",
     "is_camp": false,
     "tags": [
@@ -1541,7 +1214,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899247+00:00",
+    "last_verified": "2026-12-19T18:02:40.547509+00:00",
     "dedupe_key": "3d5d4f9b7da1",
     "is_camp": false,
     "tags": [
@@ -1570,7 +1243,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899260+00:00",
+    "last_verified": "2026-12-19T18:02:40.547535+00:00",
     "dedupe_key": "c49e22679352",
     "is_camp": false,
     "tags": [
@@ -1600,7 +1273,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "6e096f21497b",
     "is_camp": false,
     "tags": [
@@ -1632,7 +1305,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14783930",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "ece064ac0257",
     "is_camp": false,
     "tags": [
@@ -1663,7 +1336,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "541e6619ead3",
     "is_camp": false,
     "tags": [
@@ -1695,7 +1368,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/17963332",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "38b792f806eb",
     "is_camp": false,
     "tags": [
@@ -1727,7 +1400,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/18074355",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "04709c18c785",
     "is_camp": false,
     "tags": [
@@ -1758,7 +1431,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/18062606",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "a799ddcdd7fb",
     "is_camp": false,
     "tags": [
@@ -1787,7 +1460,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "663a9562d7ff",
     "is_camp": false,
     "tags": [
@@ -1817,7 +1490,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "1725c1071248",
     "is_camp": false,
     "tags": [
@@ -1846,7 +1519,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "660e6b0169c7",
     "is_camp": false,
     "tags": [
@@ -1876,7 +1549,7 @@
     "source_channel": "library",
     "source_name": "Palo Alto City Library",
     "source_url": "https://paloalto.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:09.261993+00:00",
+    "last_verified": "2026-12-19T18:01:10.856120+00:00",
     "dedupe_key": "70d34b1459ab",
     "is_camp": false,
     "tags": [
@@ -1906,7 +1579,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "16636de2f294",
     "is_camp": false,
     "tags": [
@@ -1935,7 +1608,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "0fd63fd80639",
     "is_camp": false,
     "tags": [
@@ -1967,7 +1640,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17106431",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "7e8568c0c8e3",
     "is_camp": false,
     "tags": [
@@ -1998,7 +1671,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/16868936",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "65958a194676",
     "is_camp": false,
     "tags": [
@@ -2028,7 +1701,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "828e31d4c56d",
     "is_camp": false,
     "tags": [
@@ -2058,7 +1731,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "ba93c35c8175",
     "is_camp": false,
     "tags": [
@@ -2090,7 +1763,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889212",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "7e3ea9324975",
     "is_camp": false,
     "tags": [
@@ -2119,7 +1792,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899307+00:00",
+    "last_verified": "2026-12-19T18:02:40.547611+00:00",
     "dedupe_key": "f6b78b446d54",
     "is_camp": false,
     "tags": [
@@ -2150,7 +1823,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/13005870",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "00ccf3005861",
     "is_camp": false,
     "tags": [
@@ -2180,7 +1853,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926186+00:00",
+    "last_verified": "2026-12-19T18:02:39.014023+00:00",
     "dedupe_key": "d40795acc0f9",
     "is_camp": false,
     "tags": [
@@ -2207,7 +1880,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899320+00:00",
+    "last_verified": "2026-12-19T18:02:40.547640+00:00",
     "dedupe_key": "e9d02ef8f20a",
     "is_camp": false,
     "tags": [
@@ -2236,7 +1909,7 @@
     "source_channel": "venue",
     "source_name": "Hidden Villa Farm",
     "source_url": "https://www.hiddenvilla.org/calendar/individuals-families/region-HV/",
-    "last_verified": "2026-12-18T18:36:17.899333+00:00",
+    "last_verified": "2026-12-19T18:02:40.547665+00:00",
     "dedupe_key": "fd8f7b8ac0d2",
     "is_camp": false,
     "tags": [
@@ -2266,7 +1939,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "30be6ffc5612",
     "is_camp": false,
     "tags": [
@@ -2297,7 +1970,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "85d32baae0ac",
     "is_camp": false,
     "tags": [
@@ -2328,7 +2001,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "c5bfd44ddd17",
     "is_camp": false,
     "tags": [
@@ -2359,7 +2032,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "0d03b9b22bed",
     "is_camp": false,
     "tags": [
@@ -2391,7 +2064,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784039",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "742aaf5fabb3",
     "is_camp": false,
     "tags": [
@@ -2422,7 +2095,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "db2432a6dc70",
     "is_camp": false,
     "tags": [
@@ -2452,7 +2125,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "444e89999f67",
     "is_camp": false,
     "tags": [
@@ -2481,7 +2154,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "908d138fd603",
     "is_camp": false,
     "tags": [
@@ -2511,7 +2184,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "4538c7b2bdf9",
     "is_camp": false,
     "tags": [
@@ -2541,7 +2214,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "2530aabee7ed",
     "is_camp": false,
     "tags": [
@@ -2570,7 +2243,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "7dcf135e7a6c",
     "is_camp": false,
     "tags": [
@@ -2601,7 +2274,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889215",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "fcc72a261078",
     "is_camp": false,
     "tags": [
@@ -2632,7 +2305,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15888196",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "27e27e08d427",
     "is_camp": false,
     "tags": [
@@ -2661,7 +2334,7 @@
     "source_channel": "venue",
     "source_name": "CuriOdyssey",
     "source_url": "https://curiodyssey.org/events/",
-    "last_verified": "2026-12-18T18:36:13.820912+00:00",
+    "last_verified": "2026-12-19T18:02:36.768024+00:00",
     "dedupe_key": "14e0393d7fde",
     "is_camp": false,
     "tags": [
@@ -2688,7 +2361,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926192+00:00",
+    "last_verified": "2026-12-19T18:02:39.014035+00:00",
     "dedupe_key": "d8611048c99c",
     "is_camp": false,
     "tags": [
@@ -2715,7 +2388,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926198+00:00",
+    "last_verified": "2026-12-19T18:02:39.014046+00:00",
     "dedupe_key": "f4f7ed85302b",
     "is_camp": false,
     "tags": [
@@ -2744,7 +2417,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784185",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "1dba028ee0e1",
     "is_camp": false,
     "tags": [
@@ -2775,7 +2448,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "8ec7df7ba6a7",
     "is_camp": false,
     "tags": [
@@ -2805,7 +2478,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "21c20eb238e0",
     "is_camp": false,
     "tags": [
@@ -2835,7 +2508,7 @@
     "source_channel": "venue",
     "source_name": "Hiller Aviation Museum",
     "source_url": "https://www.hiller.org/events/",
-    "last_verified": "2026-12-18T18:36:15.926203+00:00",
+    "last_verified": "2026-12-19T18:02:39.014058+00:00",
     "dedupe_key": "6e17f36025dc",
     "is_camp": false,
     "tags": [
@@ -2864,7 +2537,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784257",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "f0072cc232d8",
     "is_camp": false,
     "tags": [
@@ -2894,7 +2567,7 @@
     "source_channel": "library",
     "source_name": "Palo Alto City Library",
     "source_url": "https://paloalto.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:09.261993+00:00",
+    "last_verified": "2026-12-19T18:01:10.856120+00:00",
     "dedupe_key": "94cbef3d0579",
     "is_camp": false,
     "tags": [
@@ -2925,7 +2598,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889217",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "81380506b3f7",
     "is_camp": false,
     "tags": [
@@ -2956,7 +2629,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15888261",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "2bff6ee3f670",
     "is_camp": false,
     "tags": [
@@ -2985,13 +2658,40 @@
     "source_channel": "venue",
     "source_name": "CuriOdyssey",
     "source_url": "https://curiodyssey.org/events/",
-    "last_verified": "2026-12-18T18:36:13.820945+00:00",
+    "last_verified": "2026-12-19T18:02:36.768065+00:00",
     "dedupe_key": "3a5c88150e86",
     "is_camp": false,
     "tags": [
       "book ahead",
       "drop-in",
       "peninsula",
+      "weekday"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Museum Closed for Christmas",
+    "start_datetime": "2026-12-25T18:00:00+00:00",
+    "end_datetime": "2026-12-26T01:00:00+00:00",
+    "venue": "Hiller Aviation Museum",
+    "city": "San Carlos",
+    "county": "San Mateo",
+    "age_range": "Families",
+    "cost": "Paid",
+    "cost_amount": 15.0,
+    "ticket_status": "book ahead \u2014 sells out",
+    "ticket_url": "https://www.hiller.org/event/museum-closed-for-christmas-2/",
+    "category": "venue",
+    "source_channel": "venue",
+    "source_name": "Hiller Aviation Museum",
+    "source_url": "https://www.hiller.org/events/",
+    "last_verified": "2026-12-19T18:02:39.014069+00:00",
+    "dedupe_key": "9c20f78924a4",
+    "is_camp": false,
+    "tags": [
+      "indoors",
+      "peninsula",
+      "rainy day",
       "weekday"
     ],
     "age_group": "family"
@@ -3012,7 +2712,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "a23f3882a3b7",
     "is_camp": false,
     "tags": [
@@ -3043,7 +2743,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868980",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "c310535e78d1",
     "is_camp": false,
     "tags": [
@@ -3072,7 +2772,7 @@
     "source_channel": "venue",
     "source_name": "Palo Alto Junior Museum & Zoo",
     "source_url": "https://www.paloaltozoo.org/visit",
-    "last_verified": "2026-12-18T18:36:06.663045+00:00",
+    "last_verified": "2026-12-19T18:02:34.000858+00:00",
     "dedupe_key": "2fab1ed29e15",
     "is_camp": false,
     "tags": [
@@ -3101,7 +2801,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "bb35bb4b710b",
     "is_camp": false,
     "tags": [
@@ -3130,7 +2830,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "aae05f1ffd27",
     "is_camp": false,
     "tags": [
@@ -3162,7 +2862,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14783193",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "f7ecb74b99f0",
     "is_camp": false,
     "tags": [
@@ -3192,7 +2892,7 @@
     "source_channel": "venue",
     "source_name": "Oakland Children's Fairyland",
     "source_url": "https://fairyland.org/upcoming-events/",
-    "last_verified": "2026-12-18T18:36:23.142750+00:00",
+    "last_verified": "2026-12-19T18:02:45.296041+00:00",
     "dedupe_key": "76c979dcdf83",
     "is_camp": false,
     "tags": [
@@ -3217,7 +2917,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "9ea2d0418cc7",
     "is_camp": false,
     "tags": [
@@ -3249,7 +2949,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868981",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "3b73958caef9",
     "is_camp": false,
     "tags": [
@@ -3278,7 +2978,7 @@
     "source_channel": "venue",
     "source_name": "Palo Alto Junior Museum & Zoo",
     "source_url": "https://www.paloaltozoo.org/visit",
-    "last_verified": "2026-12-18T18:36:06.663053+00:00",
+    "last_verified": "2026-12-19T18:02:34.000872+00:00",
     "dedupe_key": "9c0f1267617e",
     "is_camp": false,
     "tags": [
@@ -3307,7 +3007,7 @@
     "source_channel": "venue",
     "source_name": "Cantor Arts Center",
     "source_url": "https://museum.stanford.edu/events",
-    "last_verified": "2026-12-18T18:36:17.499237+00:00",
+    "last_verified": "2026-12-19T18:02:40.238788+00:00",
     "dedupe_key": "eb3378ecdc56",
     "is_camp": false,
     "tags": [
@@ -3337,7 +3037,7 @@
     "source_channel": "venue",
     "source_name": "Oakland Children's Fairyland",
     "source_url": "https://fairyland.org/upcoming-events/",
-    "last_verified": "2026-12-18T18:36:23.142755+00:00",
+    "last_verified": "2026-12-19T18:02:45.296051+00:00",
     "dedupe_key": "71265d0f68d6",
     "is_camp": false,
     "tags": [
@@ -3362,7 +3062,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "9b6e554a8734",
     "is_camp": false,
     "tags": [
@@ -3393,7 +3093,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868982",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "acec00a07c26",
     "is_camp": false,
     "tags": [
@@ -3422,7 +3122,7 @@
     "source_channel": "library",
     "source_name": "San Mateo County Library",
     "source_url": "https://smcl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:16.598709+00:00",
+    "last_verified": "2026-12-19T18:01:20.066751+00:00",
     "dedupe_key": "3479a54a1b26",
     "is_camp": false,
     "tags": [
@@ -3452,7 +3152,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "e093f2f57616",
     "is_camp": false,
     "tags": [
@@ -3482,7 +3182,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "3e5ac85c9541",
     "is_camp": false,
     "tags": [
@@ -3513,7 +3213,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15454499",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "259bd870a548",
     "is_camp": false,
     "tags": [
@@ -3542,7 +3242,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "09511bba4f12",
     "is_camp": false,
     "tags": [
@@ -3573,7 +3273,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868983",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "4ae0f1b5a016",
     "is_camp": false,
     "tags": [
@@ -3604,7 +3304,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14783931",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "f33a251c9cf6",
     "is_camp": false,
     "tags": [
@@ -3635,7 +3335,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "d403022c3420",
     "is_camp": false,
     "tags": [
@@ -3665,7 +3365,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "d2e9f5796cf3",
     "is_camp": false,
     "tags": [
@@ -3694,7 +3394,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "a997be9eb4bb",
     "is_camp": false,
     "tags": [
@@ -3723,7 +3423,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "db48077453b2",
     "is_camp": false,
     "tags": [
@@ -3754,7 +3454,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/18076148",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "b5d36b72c45c",
     "is_camp": false,
     "tags": [
@@ -3784,7 +3484,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "bce9eb302f5e",
     "is_camp": false,
     "tags": [
@@ -3813,7 +3513,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "8654fb061789",
     "is_camp": false,
     "tags": [
@@ -3842,7 +3542,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "39a15a489a1b",
     "is_camp": false,
     "tags": [
@@ -3874,7 +3574,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889222",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "1ee33fcc3820",
     "is_camp": false,
     "tags": [
@@ -3905,7 +3605,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/13005871",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "77676be47ad5",
     "is_camp": false,
     "tags": [
@@ -3935,7 +3635,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "b2f4450ae3e2",
     "is_camp": false,
     "tags": [
@@ -3965,7 +3665,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "9372f7e3a286",
     "is_camp": false,
     "tags": [
@@ -3996,7 +3696,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "6ddaa9a6e18a",
     "is_camp": false,
     "tags": [
@@ -4027,7 +3727,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "d4a725b1e3e7",
     "is_camp": false,
     "tags": [
@@ -4060,7 +3760,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784040",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "11132b31f789",
     "is_camp": false,
     "tags": [
@@ -4091,7 +3791,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "06e700d1cbc6",
     "is_camp": false,
     "tags": [
@@ -4121,7 +3821,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "e006a668d92f",
     "is_camp": false,
     "tags": [
@@ -4150,7 +3850,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "74a16296dbc3",
     "is_camp": false,
     "tags": [
@@ -4181,7 +3881,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889225",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "9596328fb4ac",
     "is_camp": false,
     "tags": [
@@ -4212,7 +3912,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15888280",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "db4a1b27428d",
     "is_camp": false,
     "tags": [
@@ -4241,7 +3941,7 @@
     "source_channel": "venue",
     "source_name": "CuriOdyssey",
     "source_url": "https://curiodyssey.org/events/",
-    "last_verified": "2026-12-18T18:36:13.820955+00:00",
+    "last_verified": "2026-12-19T18:02:36.768083+00:00",
     "dedupe_key": "d7d9a2389655",
     "is_camp": false,
     "tags": [
@@ -4268,7 +3968,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "93dced41dd20",
     "is_camp": false,
     "tags": [
@@ -4300,7 +4000,7 @@
     "source_channel": "library",
     "source_name": "Santa Clara County Library District",
     "source_url": "https://sccl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:26.884256+00:00",
+    "last_verified": "2026-12-19T18:01:34.672092+00:00",
     "dedupe_key": "a6cb017e2305",
     "is_camp": false,
     "tags": [
@@ -4331,7 +4031,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784186",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "b8df85b7e76a",
     "is_camp": false,
     "tags": [
@@ -4362,7 +4062,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "6868930d968b",
     "is_camp": false,
     "tags": [
@@ -4372,6 +4072,36 @@
       "rainy day",
       "south bay",
       "storytime",
+      "weekday"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Wands & Wishes: A Noon Year's Eve Celebration",
+    "start_datetime": "2026-12-31T19:00:00+00:00",
+    "end_datetime": "2026-12-31T20:30:00+00:00",
+    "venue": "Oakland Public Library",
+    "city": "Oakland Public Library",
+    "county": "Alameda",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://oaklandlibrary.bibliocommons.com/events/6b25a1aa3c44772f5f57336d",
+    "category": "library",
+    "source_channel": "library",
+    "source_name": "Oakland Public Library",
+    "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
+    "dedupe_key": "9b0a6a130865",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "east bay",
+      "festival & fair",
+      "free",
+      "indoors",
+      "rainy day",
       "weekday"
     ],
     "age_group": "family"
@@ -4392,7 +4122,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "585684f5537a",
     "is_camp": false,
     "tags": [
@@ -4422,7 +4152,7 @@
     "source_channel": "venue",
     "source_name": "CuriOdyssey",
     "source_url": "https://curiodyssey.org/events/",
-    "last_verified": "2026-12-18T18:36:13.820966+00:00",
+    "last_verified": "2026-12-19T18:02:36.768100+00:00",
     "dedupe_key": "a9a5e402c967",
     "is_camp": false,
     "tags": [
@@ -4449,7 +4179,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "329a15adfdfc",
     "is_camp": false,
     "tags": [
@@ -4480,7 +4210,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/14784258",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "666db6293f75",
     "is_camp": false,
     "tags": [
@@ -4510,7 +4240,7 @@
     "source_channel": "library",
     "source_name": "Contra Costa County Library",
     "source_url": "https://ccclib.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:37.822033+00:00",
+    "last_verified": "2026-12-19T18:01:49.310160+00:00",
     "dedupe_key": "34e372de27f1",
     "is_camp": false,
     "tags": [
@@ -4543,7 +4273,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/15889228",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "d9a8969fdd40",
     "is_camp": false,
     "tags": [
@@ -4574,7 +4304,7 @@
     "source_channel": "library",
     "source_name": "sanmateo_pl",
     "source_url": "https://sanmateopublic.libcal.com/event/15888297",
-    "last_verified": "2026-12-18T18:35:58.899187+00:00",
+    "last_verified": "2026-12-19T18:02:15.369075+00:00",
     "dedupe_key": "f2488904d98e",
     "is_camp": false,
     "tags": [
@@ -4603,7 +4333,7 @@
     "source_channel": "venue",
     "source_name": "CuriOdyssey",
     "source_url": "https://curiodyssey.org/events/",
-    "last_verified": "2026-12-18T18:36:13.820975+00:00",
+    "last_verified": "2026-12-19T18:02:36.768114+00:00",
     "dedupe_key": "d1499ae00433",
     "is_camp": false,
     "tags": [
@@ -4630,7 +4360,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "16dc108573c9",
     "is_camp": false,
     "tags": [
@@ -4661,7 +4391,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868984",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "7acfb41cfd87",
     "is_camp": false,
     "tags": [
@@ -4690,7 +4420,7 @@
     "source_channel": "venue",
     "source_name": "Palo Alto Junior Museum & Zoo",
     "source_url": "https://www.paloaltozoo.org/visit",
-    "last_verified": "2026-12-18T18:36:06.663063+00:00",
+    "last_verified": "2026-12-19T18:02:34.000897+00:00",
     "dedupe_key": "9c244be4636c",
     "is_camp": false,
     "tags": [
@@ -4719,7 +4449,7 @@
     "source_channel": "library",
     "source_name": "Oakland Public Library",
     "source_url": "https://oaklandlibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:32.165377+00:00",
+    "last_verified": "2026-12-19T18:01:42.574340+00:00",
     "dedupe_key": "9a683a783e2a",
     "is_camp": false,
     "tags": [
@@ -4751,7 +4481,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17042799",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "fa639b840825",
     "is_camp": false,
     "tags": [
@@ -4781,7 +4511,7 @@
     "source_channel": "library",
     "source_name": "San Jose Public Library",
     "source_url": "https://sjpl.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:20.985393+00:00",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
     "dedupe_key": "70d727a9cce2",
     "is_camp": false,
     "tags": [
@@ -4811,7 +4541,7 @@
     "source_channel": "library",
     "source_name": "Alameda County Library",
     "source_url": "https://aclibrary.bibliocommons.com/v2/events",
-    "last_verified": "2026-12-18T18:35:42.653102+00:00",
+    "last_verified": "2026-12-19T18:01:55.913147+00:00",
     "dedupe_key": "5ed98f8a2e1a",
     "is_camp": false,
     "tags": [
@@ -4843,7 +4573,7 @@
     "source_channel": "library",
     "source_name": "sunnyvale_pl",
     "source_url": "https://sunnyvale.libcal.com/event/17868985",
-    "last_verified": "2026-12-18T18:35:48.657121+00:00",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
     "dedupe_key": "c4c663959a1c",
     "is_camp": false,
     "tags": [
@@ -4857,113 +4587,186 @@
     "age_group": "family"
   },
   {
-    "title": "\u201cElf\u201d Live in Concert with SF Symphony (Dec. 18-20)",
-    "start_datetime": null,
-    "end_datetime": null,
-    "venue": "Bay Area",
-    "city": "Bay Area",
-    "county": "Bay Area",
+    "title": "Palo Alto Junior Museum & Zoo \u2014 Open",
+    "start_datetime": "2027-01-03T18:00:00+00:00",
+    "end_datetime": "2027-01-04T01:00:00+00:00",
+    "venue": "Palo Alto Junior Museum & Zoo",
+    "city": "Palo Alto",
+    "county": "Santa Clara",
     "age_range": "Families",
     "cost": "Paid",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/",
-    "category": "aggregator",
-    "source_channel": "aggregator",
-    "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.508224+00:00",
-    "dedupe_key": "606d9e24318e",
+    "cost_amount": 10.0,
+    "ticket_status": "reserve ahead",
+    "ticket_url": "https://www.paloaltozoo.org/Visit",
+    "category": "venue",
+    "source_channel": "venue",
+    "source_name": "Palo Alto Junior Museum & Zoo",
+    "source_url": "https://www.paloaltozoo.org/visit",
+    "last_verified": "2026-12-19T18:02:34.000911+00:00",
+    "dedupe_key": "990e82cd72b6",
     "is_camp": false,
     "tags": [
-      "drop-in",
-      "music & dance",
-      "outdoors",
-      "san francisco"
+      "animals",
+      "book ahead",
+      "indoors",
+      "palo alto",
+      "rainy day",
+      "weekend"
     ],
     "age_group": "family"
   },
   {
-    "title": "Help Decorate SF\u2019s \u201cSummer of Love\u201d 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
-    "start_datetime": null,
-    "end_datetime": null,
-    "venue": "Bay Area",
-    "city": "Bay Area",
-    "county": "Bay Area",
+    "title": "Cantor Arts Center \u2014 Free Sunday Drop-in (art packs, galleries)",
+    "start_datetime": "2027-01-03T18:00:00+00:00",
+    "end_datetime": "2027-01-04T01:00:00+00:00",
+    "venue": "Cantor Arts Center",
+    "city": "Palo Alto",
+    "county": "Santa Clara",
     "age_range": "Families",
     "cost": "Free",
     "cost_amount": 0.0,
     "ticket_status": "free walk-up",
-    "ticket_url": "https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/",
-    "category": "aggregator",
-    "source_channel": "aggregator",
-    "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.508533+00:00",
-    "dedupe_key": "a1873fdb8e50",
+    "ticket_url": "https://museum.stanford.edu/visitor-guidelines",
+    "category": "venue",
+    "source_channel": "venue",
+    "source_name": "Cantor Arts Center",
+    "source_url": "https://museum.stanford.edu/events",
+    "last_verified": "2026-12-19T18:02:40.238816+00:00",
+    "dedupe_key": "824a68788d5c",
     "is_camp": false,
     "tags": [
+      "arts & crafts",
       "drop-in",
-      "festival & fair",
       "free",
-      "outdoors",
-      "san francisco",
-      "summer"
+      "indoors",
+      "palo alto",
+      "rainy day",
+      "weekend"
     ],
     "age_group": "family"
   },
   {
-    "title": "Union Square\u2019s \u201cWinter Walk\u201d 2026: European-Style Holiday Market (Dec. 8-27)",
-    "start_datetime": null,
-    "end_datetime": null,
-    "venue": "Bay Area",
-    "city": "Bay Area",
-    "county": "Bay Area",
-    "age_range": "Families",
-    "cost": "Paid",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-5/",
-    "category": "aggregator",
-    "source_channel": "aggregator",
-    "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.508796+00:00",
-    "dedupe_key": "774e8516cc25",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "festival & fair",
-      "outdoors"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "2026 Macy\u2019s Holiday Windows: SF\u2019s Cutest Puppies & Kittens | Nov. 20 \u2013 Dec. 31",
-    "start_datetime": null,
-    "end_datetime": null,
-    "venue": "Bay Area",
-    "city": "Bay Area",
-    "county": "Bay Area",
+    "title": "Reading to Children",
+    "start_datetime": "2027-01-04T00:00:00+00:00",
+    "end_datetime": "2027-01-04T00:30:00+00:00",
+    "venue": "San Jose Public Library",
+    "city": "San Jose Public Library",
+    "county": "Santa Clara",
     "age_range": "Families",
     "cost": "Free",
     "cost_amount": 0.0,
     "ticket_status": "free walk-up",
-    "ticket_url": "https://sf.funcheap.com/2026-macys-holiday-windows-sfs-cutest-puppies-kittens-nov-20-dec-31-2/",
-    "category": "aggregator",
-    "source_channel": "aggregator",
-    "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.509028+00:00",
-    "dedupe_key": "fa687c1d0b22",
+    "ticket_url": "https://sjpl.bibliocommons.com/events/6b22fabc2cd39e4978126f2c",
+    "category": "library",
+    "source_channel": "library",
+    "source_name": "San Jose Public Library",
+    "source_url": "https://sjpl.bibliocommons.com/v2/events",
+    "last_verified": "2026-12-19T18:01:25.890485+00:00",
+    "dedupe_key": "9c53321b9c5b",
     "is_camp": false,
     "tags": [
       "drop-in",
       "free",
-      "outdoors",
-      "san francisco"
+      "indoors",
+      "rainy day",
+      "south bay",
+      "weekend"
+    ],
+    "age_group": "kids"
+  },
+  {
+    "title": "New Years Traditions Around the World Scavenger Hunt",
+    "start_datetime": "2027-01-04T08:00:00+00:00",
+    "end_datetime": null,
+    "venue": "Sunnyvale Public Library",
+    "city": "Sunnyvale",
+    "county": "Santa Clara",
+    "lat": 37.3688,
+    "lng": -122.0363,
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sunnyvale.libcal.com/event/18013006",
+    "category": "library",
+    "source_channel": "library",
+    "source_name": "sunnyvale_pl",
+    "source_url": "https://sunnyvale.libcal.com/event/18013006",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
+    "dedupe_key": "b6b37274121a",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "free",
+      "indoors",
+      "rainy day",
+      "south bay",
+      "weekday"
     ],
     "age_group": "family"
+  },
+  {
+    "title": "Passive: Share a Goal",
+    "start_datetime": "2027-01-04T08:00:00+00:00",
+    "end_datetime": null,
+    "venue": "Sunnyvale Public Library",
+    "city": "Sunnyvale",
+    "county": "Santa Clara",
+    "lat": 37.3688,
+    "lng": -122.0363,
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sunnyvale.libcal.com/event/17223643",
+    "category": "library",
+    "source_channel": "library",
+    "source_name": "sunnyvale_pl",
+    "source_url": "https://sunnyvale.libcal.com/event/17223643",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
+    "dedupe_key": "649e14496e21",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "free",
+      "indoors",
+      "rainy day",
+      "south bay",
+      "weekday"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Teen Take & Make: Tiny Time Capsule",
+    "start_datetime": "2027-01-04T08:00:00+00:00",
+    "end_datetime": null,
+    "venue": "Sunnyvale Public Library",
+    "city": "Sunnyvale",
+    "county": "Santa Clara",
+    "lat": 37.3688,
+    "lng": -122.0363,
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sunnyvale.libcal.com/event/18015985",
+    "category": "library",
+    "source_channel": "library",
+    "source_name": "sunnyvale_pl",
+    "source_url": "https://sunnyvale.libcal.com/event/18015985",
+    "last_verified": "2026-12-19T18:02:04.863137+00:00",
+    "dedupe_key": "26b859e4ad27",
+    "is_camp": false,
+    "tags": [
+      "arts & crafts",
+      "drop-in",
+      "free",
+      "indoors",
+      "rainy day",
+      "south bay",
+      "weekday"
+    ],
+    "age_group": "teens"
   },
   {
     "title": "IlluminOdyssey 10: Interactive Glowing Science Adventure (Nov. 14-Jan. 24)",
@@ -4981,13 +4784,93 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.509272+00:00",
+    "last_verified": "2026-12-19T18:02:19.511791+00:00",
     "dedupe_key": "f2c900d59f9a",
     "is_camp": false,
     "tags": [
       "drop-in",
       "outdoors",
       "science & STEM"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Union Square\u2019s \u201cWinter Walk\u201d 2026: European-Style Holiday Market (Dec. 8-27)",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Paid",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-6/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.512443+00:00",
+    "dedupe_key": "774e8516cc25",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "festival & fair",
+      "outdoors"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission (Dec. 19-20)",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/merry-valencia-free-snowy-holiday-weekend-mission-dec-1920/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.512966+00:00",
+    "dedupe_key": "bab9b7fbfb59",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "free",
+      "outdoors",
+      "san francisco"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "\u201cElf\u201d Live in Concert with SF Symphony (Dec. 18-20)",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Paid",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20-2/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.513488+00:00",
+    "dedupe_key": "606d9e24318e",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "music & dance",
+      "outdoors",
+      "san francisco"
     ],
     "age_group": "family"
   },
@@ -5007,7 +4890,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.509989+00:00",
+    "last_verified": "2026-12-19T18:02:19.514023+00:00",
     "dedupe_key": "03bfe34bb12f",
     "is_camp": false,
     "tags": [
@@ -5034,7 +4917,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.510213+00:00",
+    "last_verified": "2026-12-19T18:02:19.514535+00:00",
     "dedupe_key": "fef3741b0c64",
     "is_camp": false,
     "tags": [
@@ -5059,7 +4942,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.510440+00:00",
+    "last_verified": "2026-12-19T18:02:19.515011+00:00",
     "dedupe_key": "36dc8713c3bc",
     "is_camp": false,
     "tags": [
@@ -5085,7 +4968,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.510670+00:00",
+    "last_verified": "2026-12-19T18:02:19.515515+00:00",
     "dedupe_key": "a4eff26dcd49",
     "is_camp": false,
     "tags": [
@@ -5095,6 +4978,35 @@
       "free",
       "outdoors",
       "sports & movement"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Help Decorate SF\u2019s \u201cSummer of Love\u201d 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/help-decorate-sfs-summer-of-love-2027-rose-parade-float-w-100000-flowers-dec-18-19/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.516007+00:00",
+    "dedupe_key": "a1873fdb8e50",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "festival & fair",
+      "free",
+      "outdoors",
+      "san francisco",
+      "summer"
     ],
     "age_group": "family"
   },
@@ -5114,7 +5026,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.511124+00:00",
+    "last_verified": "2026-12-19T18:02:19.516509+00:00",
     "dedupe_key": "26e6abf2ae9b",
     "is_camp": false,
     "tags": [
@@ -5124,6 +5036,33 @@
       "festival & fair",
       "free",
       "outdoors"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "2026 Macy\u2019s Holiday Windows: SF\u2019s Cutest Puppies & Kittens | Nov. 20 \u2013 Dec. 31",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/2026-macys-holiday-windows-sfs-cutest-puppies-kittens-nov-20-dec-31-3/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.516999+00:00",
+    "dedupe_key": "fa687c1d0b22",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "free",
+      "outdoors",
+      "san francisco"
     ],
     "age_group": "family"
   },
@@ -5143,7 +5082,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.511580+00:00",
+    "last_verified": "2026-12-19T18:02:19.517491+00:00",
     "dedupe_key": "20b62c524900",
     "is_camp": false,
     "tags": [
@@ -5153,33 +5092,6 @@
       "outdoors",
       "san francisco",
       "water play"
-    ],
-    "age_group": "family"
-  },
-  {
-    "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission (Dec. 19-20)",
-    "start_datetime": null,
-    "end_datetime": null,
-    "venue": "Bay Area",
-    "city": "Bay Area",
-    "county": "Bay Area",
-    "age_range": "Families",
-    "cost": "Free",
-    "cost_amount": 0.0,
-    "ticket_status": "free walk-up",
-    "ticket_url": "https://sf.funcheap.com/merry-valencia-free-snowy-holiday-weekend-mission-dec-1920/",
-    "category": "aggregator",
-    "source_channel": "aggregator",
-    "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.511803+00:00",
-    "dedupe_key": "bab9b7fbfb59",
-    "is_camp": false,
-    "tags": [
-      "drop-in",
-      "free",
-      "outdoors",
-      "san francisco"
     ],
     "age_group": "family"
   },
@@ -5199,7 +5111,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.512035+00:00",
+    "last_verified": "2026-12-19T18:02:19.518004+00:00",
     "dedupe_key": "4a905bdf8531",
     "is_camp": false,
     "tags": [
@@ -5224,7 +5136,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.512269+00:00",
+    "last_verified": "2026-12-19T18:02:19.518523+00:00",
     "dedupe_key": "d2eebf0bf683",
     "is_camp": false,
     "tags": [
@@ -5251,7 +5163,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.512538+00:00",
+    "last_verified": "2026-12-19T18:02:19.519027+00:00",
     "dedupe_key": "ac28b625f9b4",
     "is_camp": false,
     "tags": [
@@ -5278,7 +5190,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.512771+00:00",
+    "last_verified": "2026-12-19T18:02:19.519551+00:00",
     "dedupe_key": "47db514915e1",
     "is_camp": false,
     "tags": [
@@ -5303,7 +5215,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.512985+00:00",
+    "last_verified": "2026-12-19T18:02:19.520029+00:00",
     "dedupe_key": "ce41def5ae35",
     "is_camp": false,
     "tags": [
@@ -5329,7 +5241,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.513218+00:00",
+    "last_verified": "2026-12-19T18:02:19.520551+00:00",
     "dedupe_key": "e9aa1a6fba13",
     "is_camp": false,
     "tags": [
@@ -5354,7 +5266,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.513461+00:00",
+    "last_verified": "2026-12-19T18:02:19.521056+00:00",
     "dedupe_key": "d67ea03cde0e",
     "is_camp": false,
     "tags": [
@@ -5379,7 +5291,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.513878+00:00",
+    "last_verified": "2026-12-19T18:02:19.522524+00:00",
     "dedupe_key": "71008ad26453",
     "is_camp": false,
     "tags": [
@@ -5389,6 +5301,33 @@
       "outdoors",
       "san francisco",
       "water play"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Sucka Flea Lower Haight Holiday Market",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.524059+00:00",
+    "dedupe_key": "0313b0b4726b",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "festival & fair",
+      "free",
+      "outdoors"
     ],
     "age_group": "family"
   },
@@ -5408,7 +5347,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
-    "last_verified": "2026-12-18T18:36:01.515053+00:00",
+    "last_verified": "2026-12-19T18:02:19.525098+00:00",
     "dedupe_key": "79e5e4a18fc1",
     "is_camp": false,
     "tags": [
@@ -5432,8 +5371,8 @@
     "category": "aggregator",
     "source_channel": "aggregator",
     "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.575417+00:00",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.526121+00:00",
     "dedupe_key": "e8a2234a60a8",
     "is_camp": false,
     "tags": [
@@ -5459,8 +5398,8 @@
     "category": "aggregator",
     "source_channel": "aggregator",
     "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.575685+00:00",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/",
+    "last_verified": "2026-12-19T18:02:19.526628+00:00",
     "dedupe_key": "5e207f0db8d0",
     "is_camp": false,
     "tags": [
@@ -5485,7 +5424,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.575925+00:00",
+    "last_verified": "2026-12-19T18:02:20.004616+00:00",
     "dedupe_key": "ea1934e59c31",
     "is_camp": false,
     "tags": [
@@ -5511,7 +5450,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.576149+00:00",
+    "last_verified": "2026-12-19T18:02:20.005156+00:00",
     "dedupe_key": "e82f4ab6817c",
     "is_camp": false,
     "tags": [
@@ -5538,7 +5477,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.576381+00:00",
+    "last_verified": "2026-12-19T18:02:20.005671+00:00",
     "dedupe_key": "d5966f8b541b",
     "is_camp": false,
     "tags": [
@@ -5565,7 +5504,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.576601+00:00",
+    "last_verified": "2026-12-19T18:02:20.006152+00:00",
     "dedupe_key": "ee138e5b1d14",
     "is_camp": false,
     "tags": [
@@ -5590,7 +5529,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.576821+00:00",
+    "last_verified": "2026-12-19T18:02:20.006650+00:00",
     "dedupe_key": "becf9e4e6a33",
     "is_camp": false,
     "tags": [
@@ -5617,7 +5556,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.577345+00:00",
+    "last_verified": "2026-12-19T18:02:20.007723+00:00",
     "dedupe_key": "1094d7bc8355",
     "is_camp": false,
     "tags": [
@@ -5644,7 +5583,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.578055+00:00",
+    "last_verified": "2026-12-19T18:02:20.009234+00:00",
     "dedupe_key": "e4d3cf61784d",
     "is_camp": false,
     "tags": [
@@ -5670,7 +5609,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.578271+00:00",
+    "last_verified": "2026-12-19T18:02:20.009698+00:00",
     "dedupe_key": "f4cfa3a7b5c0",
     "is_camp": false,
     "tags": [
@@ -5700,7 +5639,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.578997+00:00",
+    "last_verified": "2026-12-19T18:02:20.011211+00:00",
     "dedupe_key": "a162a7f93a55",
     "is_camp": false,
     "tags": [
@@ -5728,7 +5667,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.579214+00:00",
+    "last_verified": "2026-12-19T18:02:20.011689+00:00",
     "dedupe_key": "0f4b419962de",
     "is_camp": false,
     "tags": [
@@ -5756,7 +5695,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.579691+00:00",
+    "last_verified": "2026-12-19T18:02:20.012693+00:00",
     "dedupe_key": "0c5b4d685bd9",
     "is_camp": false,
     "tags": [
@@ -5784,7 +5723,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.580163+00:00",
+    "last_verified": "2026-12-19T18:02:20.013711+00:00",
     "dedupe_key": "78bfd33387a0",
     "is_camp": false,
     "tags": [
@@ -5812,7 +5751,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.580411+00:00",
+    "last_verified": "2026-12-19T18:02:20.014213+00:00",
     "dedupe_key": "07713b3ab668",
     "is_camp": false,
     "tags": [
@@ -5839,7 +5778,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.580635+00:00",
+    "last_verified": "2026-12-19T18:02:20.014699+00:00",
     "dedupe_key": "b56677fb1fd6",
     "is_camp": false,
     "tags": [
@@ -5864,7 +5803,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.580859+00:00",
+    "last_verified": "2026-12-19T18:02:20.015172+00:00",
     "dedupe_key": "599f863f1be9",
     "is_camp": false,
     "tags": [
@@ -5891,7 +5830,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.581080+00:00",
+    "last_verified": "2026-12-19T18:02:20.015709+00:00",
     "dedupe_key": "1ff02efcaeca",
     "is_camp": false,
     "tags": [
@@ -5918,7 +5857,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.581301+00:00",
+    "last_verified": "2026-12-19T18:02:20.016164+00:00",
     "dedupe_key": "d21b79284e20",
     "is_camp": false,
     "tags": [
@@ -5944,7 +5883,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.581538+00:00",
+    "last_verified": "2026-12-19T18:02:20.016679+00:00",
     "dedupe_key": "bdc54cb1c980",
     "is_camp": false,
     "tags": [
@@ -5973,7 +5912,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.581738+00:00",
+    "last_verified": "2026-12-19T18:02:20.017116+00:00",
     "dedupe_key": "970c6017f88c",
     "is_camp": false,
     "tags": [
@@ -5998,7 +5937,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
-    "last_verified": "2026-12-18T18:36:02.581961+00:00",
+    "last_verified": "2026-12-19T18:02:20.017605+00:00",
     "dedupe_key": "dfd5ea6262bc",
     "is_camp": false,
     "tags": [
@@ -6024,8 +5963,8 @@
     "category": "aggregator",
     "source_channel": "aggregator",
     "source_name": "Funcheap",
-    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.596978+00:00",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/2/",
+    "last_verified": "2026-12-19T18:02:20.018559+00:00",
     "dedupe_key": "57a184938373",
     "is_camp": false,
     "tags": [
@@ -6052,7 +5991,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.597485+00:00",
+    "last_verified": "2026-12-19T18:02:20.487215+00:00",
     "dedupe_key": "9c6e41015891",
     "is_camp": false,
     "tags": [
@@ -6078,7 +6017,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.597752+00:00",
+    "last_verified": "2026-12-19T18:02:20.487767+00:00",
     "dedupe_key": "72dfeb6d3bf2",
     "is_camp": false,
     "tags": [
@@ -6103,7 +6042,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.597959+00:00",
+    "last_verified": "2026-12-19T18:02:20.488233+00:00",
     "dedupe_key": "bf530b3ed002",
     "is_camp": false,
     "tags": [
@@ -6130,7 +6069,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.598163+00:00",
+    "last_verified": "2026-12-19T18:02:20.488700+00:00",
     "dedupe_key": "807a2b9d5837",
     "is_camp": false,
     "tags": [
@@ -6139,6 +6078,32 @@
       "indoors",
       "outdoors",
       "peninsula"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Lower Haight Social Club",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Free",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/haight-social-club/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
+    "last_verified": "2026-12-19T18:02:20.489170+00:00",
+    "dedupe_key": "5d609eb959bb",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "free",
+      "outdoors"
     ],
     "age_group": "family"
   },
@@ -6158,7 +6123,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.598411+00:00",
+    "last_verified": "2026-12-19T18:02:20.489691+00:00",
     "dedupe_key": "2fb4b319c503",
     "is_camp": false,
     "tags": [
@@ -6184,7 +6149,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.598648+00:00",
+    "last_verified": "2026-12-19T18:02:20.490212+00:00",
     "dedupe_key": "3ac2fd21c795",
     "is_camp": false,
     "tags": [
@@ -6213,7 +6178,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.598871+00:00",
+    "last_verified": "2026-12-19T18:02:20.490730+00:00",
     "dedupe_key": "c51b71dd2189",
     "is_camp": false,
     "tags": [
@@ -6241,7 +6206,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.599092+00:00",
+    "last_verified": "2026-12-19T18:02:20.491207+00:00",
     "dedupe_key": "ae07749a4c4d",
     "is_camp": false,
     "tags": [
@@ -6268,7 +6233,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.599303+00:00",
+    "last_verified": "2026-12-19T18:02:20.491662+00:00",
     "dedupe_key": "7e3cf4858a70",
     "is_camp": false,
     "tags": [
@@ -6295,7 +6260,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.599529+00:00",
+    "last_verified": "2026-12-19T18:02:20.492145+00:00",
     "dedupe_key": "edfe683d101c",
     "is_camp": false,
     "tags": [
@@ -6322,7 +6287,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.599756+00:00",
+    "last_verified": "2026-12-19T18:02:20.492653+00:00",
     "dedupe_key": "c3389ff4a7e0",
     "is_camp": false,
     "tags": [
@@ -6349,7 +6314,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.599962+00:00",
+    "last_verified": "2026-12-19T18:02:20.493105+00:00",
     "dedupe_key": "9dfc4775afe9",
     "is_camp": false,
     "tags": [
@@ -6379,7 +6344,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.600209+00:00",
+    "last_verified": "2026-12-19T18:02:20.493659+00:00",
     "dedupe_key": "860c026a247f",
     "is_camp": false,
     "tags": [
@@ -6407,7 +6372,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.600454+00:00",
+    "last_verified": "2026-12-19T18:02:20.494169+00:00",
     "dedupe_key": "997f57f7b152",
     "is_camp": false,
     "tags": [
@@ -6434,7 +6399,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.600668+00:00",
+    "last_verified": "2026-12-19T18:02:20.494643+00:00",
     "dedupe_key": "a9210644ab7c",
     "is_camp": false,
     "tags": [
@@ -6461,7 +6426,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.600909+00:00",
+    "last_verified": "2026-12-19T18:02:20.495197+00:00",
     "dedupe_key": "33cbf6471f6e",
     "is_camp": false,
     "tags": [
@@ -6486,7 +6451,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.601143+00:00",
+    "last_verified": "2026-12-19T18:02:20.495749+00:00",
     "dedupe_key": "c5ad8afbc979",
     "is_camp": false,
     "tags": [
@@ -6511,13 +6476,38 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.601388+00:00",
+    "last_verified": "2026-12-19T18:02:20.496258+00:00",
     "dedupe_key": "cff03c2348f2",
     "is_camp": false,
     "tags": [
       "drop-in",
       "outdoors",
       "san francisco"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Almaden Valley Athletic Club\u2019s Annual New Year Kickoff Event",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Paid",
+    "cost_amount": 0.0,
+    "ticket_status": "free walk-up",
+    "ticket_url": "https://sf.funcheap.com/almaden-valley-athletic-clubs-annual-year-kickoff-event/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
+    "last_verified": "2026-12-19T18:02:20.497283+00:00",
+    "dedupe_key": "e9b4956ebe41",
+    "is_camp": false,
+    "tags": [
+      "drop-in",
+      "outdoors"
     ],
     "age_group": "family"
   },
@@ -6537,7 +6527,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.601859+00:00",
+    "last_verified": "2026-12-19T18:02:20.497824+00:00",
     "dedupe_key": "2776037869c0",
     "is_camp": false,
     "tags": [
@@ -6562,7 +6552,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.602102+00:00",
+    "last_verified": "2026-12-19T18:02:20.498351+00:00",
     "dedupe_key": "fec0678c8e09",
     "is_camp": false,
     "tags": [
@@ -6588,7 +6578,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.602315+00:00",
+    "last_verified": "2026-12-19T18:02:20.498789+00:00",
     "dedupe_key": "329f96394a81",
     "is_camp": false,
     "tags": [
@@ -6613,7 +6603,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.602557+00:00",
+    "last_verified": "2026-12-19T18:02:20.499249+00:00",
     "dedupe_key": "435e8b233937",
     "is_camp": false,
     "tags": [
@@ -6641,7 +6631,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.602793+00:00",
+    "last_verified": "2026-12-19T18:02:20.499767+00:00",
     "dedupe_key": "2009b1558fa6",
     "is_camp": false,
     "tags": [
@@ -6666,7 +6656,7 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.603026+00:00",
+    "last_verified": "2026-12-19T18:02:20.500277+00:00",
     "dedupe_key": "0182cf2ffd52",
     "is_camp": false,
     "tags": [
@@ -6693,13 +6683,37 @@
     "source_channel": "aggregator",
     "source_name": "Funcheap",
     "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
-    "last_verified": "2026-12-18T18:36:03.603257+00:00",
+    "last_verified": "2026-12-19T18:02:20.500788+00:00",
     "dedupe_key": "e55624394f79",
     "is_camp": false,
     "tags": [
       "arts & crafts",
       "drop-in",
       "festival & fair",
+      "outdoors"
+    ],
+    "age_group": "family"
+  },
+  {
+    "title": "Final Day to Ice Skate at Union Square\u2019s Holiday Ice Rink (2026/27 Winter Season)",
+    "start_datetime": null,
+    "end_datetime": null,
+    "venue": "Bay Area",
+    "city": "Bay Area",
+    "county": "Bay Area",
+    "age_range": "Families",
+    "cost": "Paid",
+    "cost_amount": 22.0,
+    "ticket_status": "book ahead",
+    "ticket_url": "https://sf.funcheap.com/final-day-to-ice-skate-at-union-squares-holiday-ice-rink/",
+    "category": "aggregator",
+    "source_channel": "aggregator",
+    "source_name": "Funcheap",
+    "source_url": "https://sf.funcheap.com/category/event/event-types/kids-families/page/3/",
+    "last_verified": "2026-12-19T18:02:20.501680+00:00",
+    "dedupe_key": "4a463cebcfb2",
+    "is_camp": false,
+    "tags": [
       "outdoors"
     ],
     "age_group": "family"
@@ -6720,7 +6734,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132561+00:00",
+    "last_verified": "2026-12-19T18:02:20.910776+00:00",
     "dedupe_key": "879b4599b4c8",
     "is_camp": false,
     "tags": [
@@ -6747,7 +6761,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132586+00:00",
+    "last_verified": "2026-12-19T18:02:20.910820+00:00",
     "dedupe_key": "77b65b10b632",
     "is_camp": false,
     "tags": [
@@ -6773,7 +6787,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132594+00:00",
+    "last_verified": "2026-12-19T18:02:20.910834+00:00",
     "dedupe_key": "31f4fff53b77",
     "is_camp": false,
     "tags": [
@@ -6800,7 +6814,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132601+00:00",
+    "last_verified": "2026-12-19T18:02:20.910847+00:00",
     "dedupe_key": "bdf961df7a8f",
     "is_camp": false,
     "tags": [
@@ -6825,7 +6839,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132609+00:00",
+    "last_verified": "2026-12-19T18:02:20.910862+00:00",
     "dedupe_key": "2c362b98eed6",
     "is_camp": false,
     "tags": [
@@ -6850,7 +6864,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132614+00:00",
+    "last_verified": "2026-12-19T18:02:20.910871+00:00",
     "dedupe_key": "beb4dae9478a",
     "is_camp": false,
     "tags": [
@@ -6875,7 +6889,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132619+00:00",
+    "last_verified": "2026-12-19T18:02:20.910881+00:00",
     "dedupe_key": "b8059d86ce66",
     "is_camp": false,
     "tags": [
@@ -6900,7 +6914,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132625+00:00",
+    "last_verified": "2026-12-19T18:02:20.910892+00:00",
     "dedupe_key": "2ad8c7def451",
     "is_camp": false,
     "tags": [
@@ -6925,7 +6939,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132633+00:00",
+    "last_verified": "2026-12-19T18:02:20.910906+00:00",
     "dedupe_key": "90dbc7096a89",
     "is_camp": false,
     "tags": [
@@ -6951,7 +6965,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132641+00:00",
+    "last_verified": "2026-12-19T18:02:20.910922+00:00",
     "dedupe_key": "dcd46a143571",
     "is_camp": false,
     "tags": [
@@ -6976,7 +6990,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132647+00:00",
+    "last_verified": "2026-12-19T18:02:20.910933+00:00",
     "dedupe_key": "c6da04cc52c0",
     "is_camp": false,
     "tags": [
@@ -7002,7 +7016,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132654+00:00",
+    "last_verified": "2026-12-19T18:02:20.910946+00:00",
     "dedupe_key": "383c8ad2c1ca",
     "is_camp": false,
     "tags": [
@@ -7028,7 +7042,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132658+00:00",
+    "last_verified": "2026-12-19T18:02:20.910955+00:00",
     "dedupe_key": "86c69d95502f",
     "is_camp": false,
     "tags": [
@@ -7053,7 +7067,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132666+00:00",
+    "last_verified": "2026-12-19T18:02:20.910964+00:00",
     "dedupe_key": "dd8d7e8fab69",
     "is_camp": false,
     "tags": [
@@ -7079,7 +7093,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132673+00:00",
+    "last_verified": "2026-12-19T18:02:20.910977+00:00",
     "dedupe_key": "344804870604",
     "is_camp": false,
     "tags": [
@@ -7104,7 +7118,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132679+00:00",
+    "last_verified": "2026-12-19T18:02:20.910990+00:00",
     "dedupe_key": "8f1a90c1b093",
     "is_camp": false,
     "tags": [
@@ -7130,7 +7144,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132684+00:00",
+    "last_verified": "2026-12-19T18:02:20.910999+00:00",
     "dedupe_key": "0eae9aeafecf",
     "is_camp": false,
     "tags": [
@@ -7157,7 +7171,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132694+00:00",
+    "last_verified": "2026-12-19T18:02:20.911012+00:00",
     "dedupe_key": "a7d57d3c68e5",
     "is_camp": false,
     "tags": [
@@ -7182,7 +7196,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132701+00:00",
+    "last_verified": "2026-12-19T18:02:20.911024+00:00",
     "dedupe_key": "36da7dc9633c",
     "is_camp": false,
     "tags": [
@@ -7207,7 +7221,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132706+00:00",
+    "last_verified": "2026-12-19T18:02:20.911034+00:00",
     "dedupe_key": "facfd8755fd6",
     "is_camp": false,
     "tags": [
@@ -7232,7 +7246,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132710+00:00",
+    "last_verified": "2026-12-19T18:02:20.911049+00:00",
     "dedupe_key": "b1d3268e0cc8",
     "is_camp": false,
     "tags": [
@@ -7258,7 +7272,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132715+00:00",
+    "last_verified": "2026-12-19T18:02:20.911057+00:00",
     "dedupe_key": "02367ecd1549",
     "is_camp": false,
     "tags": [
@@ -7283,7 +7297,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132723+00:00",
+    "last_verified": "2026-12-19T18:02:20.911072+00:00",
     "dedupe_key": "779c1946c9be",
     "is_camp": false,
     "tags": [
@@ -7309,7 +7323,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132732+00:00",
+    "last_verified": "2026-12-19T18:02:20.911088+00:00",
     "dedupe_key": "9509ce0c9fa0",
     "is_camp": false,
     "tags": [
@@ -7334,7 +7348,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132738+00:00",
+    "last_verified": "2026-12-19T18:02:20.911100+00:00",
     "dedupe_key": "376e6c5bf8ff",
     "is_camp": false,
     "tags": [
@@ -7360,7 +7374,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132745+00:00",
+    "last_verified": "2026-12-19T18:02:20.911113+00:00",
     "dedupe_key": "00f5775167da",
     "is_camp": false,
     "tags": [
@@ -7385,7 +7399,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132753+00:00",
+    "last_verified": "2026-12-19T18:02:20.911128+00:00",
     "dedupe_key": "83f6a95c08ce",
     "is_camp": false,
     "tags": [
@@ -7410,7 +7424,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132759+00:00",
+    "last_verified": "2026-12-19T18:02:20.911140+00:00",
     "dedupe_key": "cb855aff1592",
     "is_camp": false,
     "tags": [
@@ -7436,7 +7450,7 @@
     "source_channel": "aggregator",
     "source_name": "Bay Area Kid Fun",
     "source_url": "https://www.bayareakidfun.com/weekend-highlights/",
-    "last_verified": "2026-12-18T18:36:04.132764+00:00",
+    "last_verified": "2026-12-19T18:02:20.911149+00:00",
     "dedupe_key": "816fda9af4e2",
     "is_camp": false,
     "tags": [
@@ -7461,7 +7475,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812817+00:00",
+    "last_verified": "2026-12-19T18:02:21.010801+00:00",
     "dedupe_key": "2c4365b29b29",
     "is_camp": false,
     "tags": [
@@ -7487,7 +7501,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812839+00:00",
+    "last_verified": "2026-12-19T18:02:21.010841+00:00",
     "dedupe_key": "b76fe822dd07",
     "is_camp": false,
     "tags": [
@@ -7515,7 +7529,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812857+00:00",
+    "last_verified": "2026-12-19T18:02:21.010875+00:00",
     "dedupe_key": "1ae44c970124",
     "is_camp": false,
     "tags": [
@@ -7541,7 +7555,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812867+00:00",
+    "last_verified": "2026-12-19T18:02:21.010894+00:00",
     "dedupe_key": "b7ce1d97eb6b",
     "is_camp": false,
     "tags": [
@@ -7567,7 +7581,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812885+00:00",
+    "last_verified": "2026-12-19T18:02:21.010932+00:00",
     "dedupe_key": "b8d8677f3889",
     "is_camp": false,
     "tags": [
@@ -7593,7 +7607,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812893+00:00",
+    "last_verified": "2026-12-19T18:02:21.010953+00:00",
     "dedupe_key": "b74dce8843a5",
     "is_camp": false,
     "tags": [
@@ -7619,7 +7633,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812902+00:00",
+    "last_verified": "2026-12-19T18:02:21.010970+00:00",
     "dedupe_key": "ed13c5b29e5e",
     "is_camp": false,
     "tags": [
@@ -7646,7 +7660,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812909+00:00",
+    "last_verified": "2026-12-19T18:02:21.010991+00:00",
     "dedupe_key": "7be1db41f4c2",
     "is_camp": false,
     "tags": [
@@ -7673,7 +7687,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812918+00:00",
+    "last_verified": "2026-12-19T18:02:21.011009+00:00",
     "dedupe_key": "ec003610d40e",
     "is_camp": false,
     "tags": [
@@ -7700,7 +7714,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812926+00:00",
+    "last_verified": "2026-12-19T18:02:21.011026+00:00",
     "dedupe_key": "921a9a325b02",
     "is_camp": false,
     "tags": [
@@ -7727,7 +7741,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812937+00:00",
+    "last_verified": "2026-12-19T18:02:21.011048+00:00",
     "dedupe_key": "3a19a8c94199",
     "is_camp": false,
     "tags": [
@@ -7754,7 +7768,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812945+00:00",
+    "last_verified": "2026-12-19T18:02:21.011065+00:00",
     "dedupe_key": "f249b2869e9c",
     "is_camp": false,
     "tags": [
@@ -7781,7 +7795,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812951+00:00",
+    "last_verified": "2026-12-19T18:02:21.011078+00:00",
     "dedupe_key": "09bce9152979",
     "is_camp": false,
     "tags": [
@@ -7807,7 +7821,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812959+00:00",
+    "last_verified": "2026-12-19T18:02:21.011095+00:00",
     "dedupe_key": "fa66269f69df",
     "is_camp": false,
     "tags": [
@@ -7833,7 +7847,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812965+00:00",
+    "last_verified": "2026-12-19T18:02:21.011106+00:00",
     "dedupe_key": "72a6cd07569e",
     "is_camp": false,
     "tags": [
@@ -7859,7 +7873,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812973+00:00",
+    "last_verified": "2026-12-19T18:02:21.011122+00:00",
     "dedupe_key": "845f525e7288",
     "is_camp": false,
     "tags": [
@@ -7885,7 +7899,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812980+00:00",
+    "last_verified": "2026-12-19T18:02:21.011136+00:00",
     "dedupe_key": "2732cee8a88b",
     "is_camp": false,
     "tags": [
@@ -7911,7 +7925,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812989+00:00",
+    "last_verified": "2026-12-19T18:02:21.011154+00:00",
     "dedupe_key": "7fe07a164ae0",
     "is_camp": false,
     "tags": [
@@ -7937,7 +7951,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.812996+00:00",
+    "last_verified": "2026-12-19T18:02:21.011169+00:00",
     "dedupe_key": "bc05b475465e",
     "is_camp": false,
     "tags": [
@@ -7964,7 +7978,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813004+00:00",
+    "last_verified": "2026-12-19T18:02:21.011185+00:00",
     "dedupe_key": "9e7930e08b39",
     "is_camp": false,
     "tags": [
@@ -7991,7 +8005,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813011+00:00",
+    "last_verified": "2026-12-19T18:02:21.011201+00:00",
     "dedupe_key": "2a331d583f47",
     "is_camp": false,
     "tags": [
@@ -8018,7 +8032,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813019+00:00",
+    "last_verified": "2026-12-19T18:02:21.011217+00:00",
     "dedupe_key": "b769a4133611",
     "is_camp": false,
     "tags": [
@@ -8044,7 +8058,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813027+00:00",
+    "last_verified": "2026-12-19T18:02:21.011232+00:00",
     "dedupe_key": "fe2b34226c66",
     "is_camp": false,
     "tags": [
@@ -8071,7 +8085,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813037+00:00",
+    "last_verified": "2026-12-19T18:02:21.011250+00:00",
     "dedupe_key": "226f0525a1fd",
     "is_camp": false,
     "tags": [
@@ -8097,7 +8111,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813046+00:00",
+    "last_verified": "2026-12-19T18:02:21.011269+00:00",
     "dedupe_key": "d7eb4b26e9af",
     "is_camp": false,
     "tags": [
@@ -8124,7 +8138,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813055+00:00",
+    "last_verified": "2026-12-19T18:02:21.011284+00:00",
     "dedupe_key": "c8e9387ef11f",
     "is_camp": false,
     "tags": [
@@ -8150,7 +8164,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813063+00:00",
+    "last_verified": "2026-12-19T18:02:21.011318+00:00",
     "dedupe_key": "0294dc59711b",
     "is_camp": false,
     "tags": [
@@ -8176,7 +8190,7 @@
     "source_channel": "aggregator",
     "source_name": "510 Families",
     "source_url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
-    "last_verified": "2026-12-18T18:36:04.813077+00:00",
+    "last_verified": "2026-12-19T18:02:21.011351+00:00",
     "dedupe_key": "254d57196633",
     "is_camp": false,
     "tags": [
@@ -8202,7 +8216,7 @@
     "source_channel": "venue",
     "source_name": "Lawrence Hall of Science",
     "source_url": "https://www.lawrencehallofscience.org/visitors/events/",
-    "last_verified": "2026-12-18T18:36:23.466207+00:00",
+    "last_verified": "2026-12-19T18:02:45.556716+00:00",
     "dedupe_key": "12b8242d1519",
     "is_camp": false,
     "tags": [
@@ -8231,7 +8245,7 @@
     "source_channel": "venue",
     "source_name": "Lawrence Hall of Science",
     "source_url": "https://www.lawrencehallofscience.org/visitors/events/",
-    "last_verified": "2026-12-18T18:36:23.466328+00:00",
+    "last_verified": "2026-12-19T18:02:45.556931+00:00",
     "dedupe_key": "da7cb2b6de18",
     "is_camp": false,
     "tags": [
@@ -8260,7 +8274,7 @@
     "source_channel": "venue",
     "source_name": "Lawrence Hall of Science",
     "source_url": "https://www.lawrencehallofscience.org/visitors/events/",
-    "last_verified": "2026-12-18T18:36:23.466410+00:00",
+    "last_verified": "2026-12-19T18:02:45.557106+00:00",
     "dedupe_key": "7652f7f57ac1",
     "is_camp": false,
     "tags": [
