@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-19T18:01:10.855905+00:00",
+  "run_at": "2026-12-20T18:06:31.525413+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 324,
-  "deduped_events": 293,
+  "raw_events": 323,
+  "deduped_events": 286,
   "channels": [
     {
       "source": "Palo Alto City Library",
@@ -14,17 +14,17 @@
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "source": "San Francisco Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 29
+      "count": 27
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 29
+      "count": 30
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -254,12 +254,12 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 5
+      "count": 8
     },
     {
       "source": "Hiller Aviation Museum",
@@ -279,7 +279,7 @@
     {
       "source": "Hidden Villa Farm",
       "status": "ok",
-      "count": 14
+      "count": 13
     },
     {
       "source": "Midpeninsula Open Space",
@@ -294,7 +294,7 @@
     {
       "source": "Oakland Children's Fairyland",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "source": "Lawrence Hall of Science",
