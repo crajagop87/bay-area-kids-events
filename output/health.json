@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-12-22T20:08:48.534923+00:00",
+  "run_at": "2026-12-23T19:45:33.796536+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 332,
-  "deduped_events": 303,
+  "raw_events": 320,
+  "deduped_events": 293,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 7
+      "count": 10
     },
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 13
+      "count": 17
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 17
+      "count": 15
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 21
+      "count": 18
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 29
+      "count": 25
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 32
+      "count": 33
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 15
+      "count": 10
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -234,12 +234,12 @@
     {
       "source": "Bay Area Kid Fun",
       "status": "ok",
-      "count": 29
+      "count": 30
     },
     {
       "source": "510 Families",
       "status": "ok",
-      "count": 30
+      "count": 28
     },
     {
       "source": "Bay Area Kids Go",
@@ -259,7 +259,7 @@
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "source": "Hiller Aviation Museum",
@@ -279,7 +279,7 @@
     {
       "source": "Hidden Villa Farm",
       "status": "ok",
-      "count": 8
+      "count": 4
     },
     {
       "source": "Midpeninsula Open Space",
