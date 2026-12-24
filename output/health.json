@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-23T19:45:33.796536+00:00",
+  "run_at": "2026-12-24T19:44:59.334297+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 320,
-  "deduped_events": 293,
+  "raw_events": 325,
+  "deduped_events": 297,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "source": "San Mateo County Library",
@@ -19,12 +19,12 @@
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 17
+      "count": 20
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 10
+      "count": 12
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 15
+      "count": 16
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 25
+      "count": 24
     },
     {
       "source": "Mountain View Public Library",
@@ -69,7 +69,7 @@
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -234,7 +234,7 @@
     {
       "source": "Bay Area Kid Fun",
       "status": "ok",
-      "count": 30
+      "count": 31
     },
     {
       "source": "510 Families",
@@ -259,12 +259,12 @@
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -279,7 +279,7 @@
     {
       "source": "Hidden Villa Farm",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "source": "Midpeninsula Open Space",
