@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-25T19:31:48.236691+00:00",
+  "run_at": "2026-12-26T18:36:02.379762+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 577,
-  "deduped_events": 372,
+  "raw_events": 337,
+  "deduped_events": 307,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "source": "San Mateo County Library",
@@ -19,7 +19,7 @@
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "source": "Santa Clara County Library District",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 16
+      "count": 15
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 26
+      "count": 27
     },
     {
       "source": "Mountain View Public Library",
@@ -64,172 +64,172 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 31
+      "count": 33
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 12
+      "count": 13
     },
     {
       "source": "Eventbrite/Palo Alto",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/San Jose",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/Mountain View",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/Sunnyvale",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/San Mateo",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/Redwood City",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Menlo Park",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "source": "Eventbrite/Cupertino",
       "status": "ok",
-      "count": 11
+      "count": 0
     },
     {
       "source": "Eventbrite/Los Altos",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/Campbell",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/Los Gatos",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/Saratoga",
       "status": "ok",
-      "count": 4
+      "count": 0
     },
     {
       "source": "Eventbrite/Milpitas",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "source": "Eventbrite/Santa Clara",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/Los Altos Hills",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Eventbrite/Burlingame",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Foster City",
       "status": "ok",
-      "count": 13
+      "count": 0
     },
     {
       "source": "Eventbrite/San Carlos",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/Belmont",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/San Bruno",
       "status": "ok",
-      "count": 17
+      "count": 0
     },
     {
       "source": "Eventbrite/Millbrae",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Half Moon Bay",
       "status": "ok",
-      "count": 12
+      "count": 0
     },
     {
       "source": "Eventbrite/San Francisco",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Oakland",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Berkeley",
       "status": "ok",
-      "count": 16
+      "count": 0
     },
     {
       "source": "Eventbrite/Fremont",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "source": "Eventbrite/Hayward",
       "status": "ok",
-      "count": 8
+      "count": 0
     },
     {
       "source": "Eventbrite/Walnut Creek",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Eventbrite/Pleasanton",
       "status": "ok",
-      "count": 9
+      "count": 0
     },
     {
       "source": "Eventbrite/Dublin",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Eventbrite/Santa Cruz",
       "status": "ok",
-      "count": 4
+      "count": 0
     },
     {
       "source": "Funcheap",
       "status": "ok",
-      "count": 88
+      "count": 85
     },
     {
       "source": "Bay Area Kid Fun",
@@ -254,7 +254,7 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "source": "CuriOdyssey",
@@ -264,7 +264,7 @@
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 11
+      "count": 9
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -274,7 +274,7 @@
     {
       "source": "Cantor Arts Center",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "source": "Hidden Villa Farm",
@@ -284,12 +284,12 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "source": "Exploratorium",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Oakland Children's Fairyland",
