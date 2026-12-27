@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-26T18:36:02.379762+00:00",
+  "run_at": "2026-12-27T18:40:45.104530+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
   "raw_events": 337,
-  "deduped_events": 307,
+  "deduped_events": 309,
   "channels": [
     {
       "source": "Palo Alto City Library",
@@ -14,7 +14,7 @@
     {
       "source": "San Mateo County Library",
       "status": "ok",
-      "count": 11
+      "count": 13
     },
     {
       "source": "San Jose Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 33
+      "count": 32
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -229,7 +229,7 @@
     {
       "source": "Funcheap",
       "status": "ok",
-      "count": 85
+      "count": 82
     },
     {
       "source": "Bay Area Kid Fun",
@@ -254,7 +254,7 @@
     {
       "source": "Palo Alto Junior Museum & Zoo",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "CuriOdyssey",
@@ -264,7 +264,7 @@
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -294,7 +294,7 @@
     {
       "source": "Oakland Children's Fairyland",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "source": "Lawrence Hall of Science",
