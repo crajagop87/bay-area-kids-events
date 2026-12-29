@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-28T23:36:57.504054+00:00",
+  "run_at": "2026-12-29T21:01:17.287407+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 366,
-  "deduped_events": 339,
+  "raw_events": 367,
+  "deduped_events": 340,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
       "source": "San Mateo County Library",
@@ -24,7 +24,7 @@
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 14
+      "count": 16
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 14
+      "count": 12
     },
     {
       "source": "Berkeley Public Library",
@@ -54,7 +54,7 @@
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 35
+      "count": 34
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 35
+      "count": 37
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -259,7 +259,7 @@
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "source": "Hiller Aviation Museum",
@@ -284,7 +284,7 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "source": "Exploratorium",
