@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-29T21:01:17.287407+00:00",
+  "run_at": "2026-12-30T23:48:18.334865+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 367,
-  "deduped_events": 340,
+  "raw_events": 366,
+  "deduped_events": 348,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "source": "San Mateo County Library",
@@ -19,12 +19,12 @@
     {
       "source": "San Jose Public Library",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 16
+      "count": 13
     },
     {
       "source": "San Francisco Public Library",
@@ -34,7 +34,7 @@
     {
       "source": "Oakland Public Library",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "source": "Berkeley Public Library",
@@ -49,12 +49,12 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 27
+      "count": 26
     },
     {
       "source": "Alameda County Library",
       "status": "ok",
-      "count": 34
+      "count": 30
     },
     {
       "source": "Mountain View Public Library",
@@ -64,12 +64,12 @@
     {
       "source": "Sunnyvale Public Library",
       "status": "ok",
-      "count": 37
+      "count": 38
     },
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 14
+      "count": 12
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -234,12 +234,12 @@
     {
       "source": "Bay Area Kid Fun",
       "status": "ok",
-      "count": 36
+      "count": 43
     },
     {
       "source": "510 Families",
       "status": "ok",
-      "count": 28
+      "count": 26
     },
     {
       "source": "Bay Area Kids Go",
@@ -284,7 +284,7 @@
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
       "source": "Exploratorium",
