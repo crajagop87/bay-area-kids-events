@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-30T23:48:18.334865+00:00",
+  "run_at": "2026-12-31T20:45:56.658074+00:00",
   "window_days": 16,
   "channels_ok": 60,
   "channels_total": 60,
-  "raw_events": 366,
-  "deduped_events": 348,
+  "raw_events": 364,
+  "deduped_events": 347,
   "channels": [
     {
       "source": "Palo Alto City Library",
       "status": "ok",
-      "count": 7
+      "count": 9
     },
     {
       "source": "San Mateo County Library",
@@ -24,7 +24,7 @@
     {
       "source": "Santa Clara County Library District",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "source": "San Francisco Public Library",
@@ -49,7 +49,7 @@
     {
       "source": "Contra Costa County Library",
       "status": "ok",
-      "count": 26
+      "count": 25
     },
     {
       "source": "Alameda County Library",
@@ -69,7 +69,7 @@
     {
       "source": "San Mateo Public Library",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "source": "Eventbrite/Palo Alto",
@@ -229,7 +229,7 @@
     {
       "source": "Funcheap",
       "status": "ok",
-      "count": 88
+      "count": 86
     },
     {
       "source": "Bay Area Kid Fun",
@@ -259,12 +259,12 @@
     {
       "source": "CuriOdyssey",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "source": "Hiller Aviation Museum",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "source": "Children's Discovery Museum SJ",
@@ -279,12 +279,12 @@
     {
       "source": "Hidden Villa Farm",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
       "source": "Midpeninsula Open Space",
       "status": "ok",
-      "count": 6
+      "count": 8
     },
     {
       "source": "Exploratorium",
